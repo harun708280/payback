@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payback</title>
+    <link rel="icon" type="image/x-icon" href="/assets/icons/favicon.ico" />
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font: Inter -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/assets/css/style.css" />
+
+    <!-- Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#37B2F7",
+              secondary: "#282772",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-gray-50 scroll-smooth overflow-x-hidden">
+    <!--  Nav -->
+    <header
+      class="bg-secondary py-[15px] fixed left-0 right-0 z-50 border-b border-white/5"
+    >
+      <div class="container flex items-center justify-between">
+        <a href="#home">
+          <img
+            src="/assets/icons/Paybacck.svg"
+            alt="Payback Logo"
+            class="w-auto h-10"
+          />
+        </a>
+
+        <nav
+          class="hidden lg:flex space-x-6 font-semibold text-white uppercase text-[14px]"
+        >
+          <a href="#home" class="transition hover:text-primary">Home</a>
+          <div class="relative group">
+            <a class="flex items-start gap-1 transition cursor-pointer">
+              Solutions <span><img src="/assets/icons/Icon.svg" alt="" /></span>
+            </a>
+
+            <div
+              class="absolute left-0 z-50 invisible w-48 mt-2 overflow-hidden text-black transition-all duration-300 bg-white rounded-md shadow-lg opacity-0 group-hover:opacity-100 group-hover:visible"
+            >
+              <a
+                href="#ValueProposition"
+                class="block px-4 py-2 hover:bg-gray-100 hover:text-primary"
+              >
+                Value Proposition</a
+              >
+              <a
+                href="#PaybacckHelps"
+                class="block px-4 py-2 hover:bg-gray-100 hover:text-primary"
+                >Paybacck Helps</a
+              >
+              <a
+                href="#PlatformPillars"
+                class="block px-4 py-2 hover:bg-gray-100 hover:text-primary"
+                >Platform Pillars</a
+              >
+              <a
+                href="#WhoFors"
+                class="block px-4 py-2 hover:bg-gray-100 hover:text-primary"
+                >Who It’s Fors</a
+              >
+            </div>
+          </div>
+          <a href="#about-us" class="transition hover:text-primary">About Us</a>
+          <a href="#work" class="transition hover:text-primary">How It Works</a>
+          <a href="#contact-us" class="transition hover:text-primary"
+            >Contact Us</a
+          >
+        </nav>
+
+        <div class="hidden space-x-4 lg:flex">
+          <button class="primary-button px-[24px] py-[11px]">Sign in</button>
+          <button class="secondary-button px-[24px] py-[11px]">
+            Book a demo
+          </button>
+        </div>
+
+        <!--  Mobile  Button -->
+        <button id="menu-btn" class="z-50 lg:hidden focus:outline-none">
+          <img
+            id="menu-icon"
+            src="/assets/icons/menu.svg"
+            alt="menu"
+            class="w-7 h-7"
+          />
+        </button>
+      </div>
+
+      <!--  Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="fixed top-0 right-0 z-40 w-3/4 h-full p-4 text-white transition-transform duration-500 ease-in-out transform translate-x-full md:w-1/2 bg-secondary lg:hidden"
+      >
+        <nav
+          class="flex flex-col items-start space-y-6 mt-16 text-[15px] font-semibold uppercase"
+        >
+          <a href="#home" class="transition hover:text-primary">Home</a>
+          <div class="relative group">
+            <p class="flex gap-1 transition cursor-pointer">
+              Solutions <span><img src="/assets/icons/Icon.svg" alt="" /></span>
+            </p>
+
+            <div
+              class="absolute left-0 z-50 invisible w-48 mt-2 overflow-hidden text-black transition-all duration-300 bg-white rounded-md shadow-lg opacity-0 group-hover:opacity-100 group-hover:visible"
+            >
+              <a
+                href="#ValueProposition"
+                class="block px-4 py-2 hover:bg-gray-100 hover:text-primary"
+              >
+                Value Proposition</a
+              >
+              <a
+                href="#PaybacckHelps"
+                class="block px-4 py-2 hover:bg-gray-100 hover:text-primary"
+                >Paybacck Helps</a
+              >
+              <a
+                href="#PlatformPillars"
+                class="block px-4 py-2 hover:bg-gray-100 hover:text-primary"
+                >Platform Pillars</a
+              >
+              <a
+                href="#WhoFors"
+                class="block px-4 py-2 hover:bg-gray-100 hover:text-primary"
+                >Who It’s Fors</a
+              >
+            </div>
+          </div>
+          <a href="#about-us" class="transition hover:text-primary">About Us</a>
+          <a href="#helps" class="transition hover:text-primary">Helps</a>
+          <a href="#features" class="transition hover:text-primary">Features</a>
+          <a href="#contact-us" class="transition hover:text-primary"
+            >Contact Us</a
+          >
+
+          <div class="flex flex-col w-full gap-3 mt-6">
+            <button class="w-full primary-button menu-link px-[24px] py-[11px]">
+              Sign in
+            </button>
+            <button class="secondary-button menu-link px-[24px] py-[11px]">
+              Book a demo
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- End Nav -->
+
+    <!-- Hero Section -->
+   <section
+  id="home"
+  class="relative flex items-center justify-center overflow-hidden text-center text-white bg-center bg-no-repeat bg-cover"
+  style="background-image: url('/assets/images/hero-bg-2.png')"
+>
+  <div
+    class="container relative z-20 flex flex-col items-center justify-between w-full"
+  >
+    <div
+      class="absolute z-0 top-14 -left-28 wow animate__animated animate__fadeInLeft"
+      data-wow-duration="1.2s"
+    >
+      <img src="/assets/images/Paybacck-p.png" alt="Paybacck" />
+    </div>
+
+    <div
+      class="max-w-[760px] pt-[90px] lg:pt-[150px] mx-auto flex flex-col items-center text-center"
+    >
+      <h1
+        class="wow animate__animated animate__fadeInUp text-[24px] sm:text-[28px] md:text-[38px] lg:text-[50px] !leading-[32px] md:!leading-[48px] tracking-tight font-semibold lg:!leading-[60px]"
+        data-wow-delay="0.2s"
+      >
+        Stop Wasting Millions on Failed Tech Investments.
+      </h1>
+
+      <p
+        class="wow animate__animated animate__fadeInUp text-[15px] sm:text-[17px] md:text-[18px] text-white/80 pt-[12px] md:pt-[18px]"
+        data-wow-delay="0.4s"
+      >
+        Paybacck is the only research-driven platform that tells you whether a
+        technology initiative is worth pursuing—before you commit time, budget,
+        and resources.
+      </p>
+
+      <div
+        class="wow animate__animated animate__fadeInUp flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap w-full sm:justify-center mt-[24px] sm:mt-[24px] lg:mt-[30px]"
+        data-wow-delay="0.6s"
+      >
+        <button
+          class="primary-button px-[22px] py-[10px] sm:py-[9px] lg:px-[32px] lg:py-[12px] w-full sm:w-auto uppercase flex items-center justify-center gap-2 text-[14px]"
+        >
+          Start Free Trial
+          <span><img src="/assets/icons/long-arrow-right.svg" alt="" /></span>
+        </button>
+        <button
+          class="secondary-button px-[22px] py-[10px] sm:py-[9px] lg:px-[32px] lg:py-[12px] w-full sm:w-auto uppercase flex items-center justify-center gap-2 text-[14px]"
+        >
+          See How It Works
+        </button>
+      </div>
+    </div>
+
+    <div
+      class="wow animate__animated animate__fadeInUp relative mt-8 lg:mt-[40px] max-w-[950px] w-full overflow-hidden"
+      data-wow-delay="0.6s"
+    >
+      <img
+        src="/assets/images/hero-man.png"
+        alt="hero man"
+        class="object-contain w-full h-auto"
+      />
+    </div>
+  </div>
+</section>
+
+    <!-- End Hero Section -->
+
+    <!-- Trusted Framework -->
+    <section id="about-us" class="pt-[60px] lg:pt-[90px]">
+      <div class="container">
+        <h6
+          class="wow animate__animated animate__fadeInDown text-black uppercase text-[18px] font-medium lg:text-[20px] leading-[24px] tracking-[5%] text-center"
+          data-wow-duration="1s"
+        >
+          Trusted Framework, Proven Results.
+        </h6>
+
+        <div
+          class="flex items-center gap-[34px] justify-between flex-wrap md:flex-nowrap pt-[25px] lg:pt-[35px]"
+        >
+          <div
+            class="flex items-center gap-[10px] justify-between flex-wrap lg:flex-nowrap"
+          >
+            <div
+              class="wow animate__animated animate__fadeInUp opacity-100 w-full gap-6 rounded-3xl p-6 bg-white shadow-[0px_19px_34px_0px_#0000000A]"
+              data-wow-delay="0.1s"
+            >
+              <h6 class="text-[22px] lg:text-[30px] font-medium tracking-[3%]">
+                6+
+              </h6>
+              <p
+                class="text-[14px] text-[#6E6E6E] font-medium tracking-[3%] pt-2 lg:pt-5"
+              >
+                Years of research behind every assessment.
+              </p>
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp opacity-100 gap-6 rounded-3xl p-6 bg-white shadow-[0px_19px_34px_0px_#0000000A] w-full"
+              data-wow-delay="0.3s"
+            >
+              <h6 class="text-[22px] lg:text-[30px] font-medium tracking-[3%]">
+                12–25%
+              </h6>
+              <p
+                class="text-[14px] text-[#6E6E6E] font-medium tracking-[3%] pt-2 lg:pt-5"
+              >
+                Reduction in IT costs for enterprises.
+              </p>
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp opacity-100 w-full gap-6 rounded-3xl p-6 bg-white shadow-[0px_19px_34px_0px_#0000000A]"
+              data-wow-delay="0.5s"
+            >
+              <h6 class="text-[22px] lg:text-[30px] font-medium tracking-[3%]">
+                $100M+
+              </h6>
+              <p
+                class="text-[14px] text-[#6E6E6E] font-medium tracking-[3%] pt-2 lg:pt-5"
+              >
+                Millions saved by avoiding failed initiatives.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="flex items-center gap-[12px] md:gap-[34px] justify-between md:flex-wrap lg:flex-nowrap"
+          >
+            <div
+              class="wow animate__animated animate__zoomIn flex items-center"
+              data-wow-delay="0.2s"
+            >
+              <img
+                src="./assets/icons/Fictional company logo.svg"
+                alt="Fictional company"
+                class="w-[130px] md:w-auto"
+              />
+            </div>
+            <div
+              class="wow animate__animated animate__zoomIn flex items-center"
+              data-wow-delay="0.4s"
+            >
+              <img
+                src="./assets/icons/Fictional company logo (1).svg"
+                alt="Fictional company"
+                class="w-[130px] md:w-auto"
+              />
+            </div>
+            <div
+              class="wow animate__animated animate__zoomIn flex items-center"
+              data-wow-delay="0.6s"
+            >
+              <img
+                src="./assets/icons/Fictional company logo (2).svg"
+                alt="Fictional company"
+                class="w-[130px] md:w-auto"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- End Trusted Framework -->
+
+    <!-- Problem + Value Proposition -->
+    <section id="ValueProposition" class="container">
+      <div
+        class="flex flex-col-reverse items-center gap-[30px] lg:flex-row lg:gap-[78px] pt-[60px] lg:pt-[90px]"
+      >
+        <div
+          class="lg:w-[49%] wow animate__animated animate__fadeInUp"
+          data-wow-duration="1.2s"
+        >
+          <img
+            src="/assets/images/ValueProposition.png"
+            alt="ValueProposition.png"
+          />
+        </div>
+
+        <div
+          class="lg:w-[51%] wow animate__animated animate__fadeIn"
+          data-wow-duration="1.2s"
+        >
+          <p
+            class="tag w-fit wow animate__animated animate__fadeInDown"
+            data-wow-delay="0.1s"
+          >
+            Problem + Value Proposition
+          </p>
+
+          <h2
+            class="section-header pt-[16px] lg:pt-[20px] wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.2s"
+          >
+            70% of digital initiatives fail to deliver promised value.
+            Enterprises waste billions chasing ideas without clarity.
+          </h2>
+
+          <p
+            class="section-description pt-[16px] lg:pt-[24px] pb-[22px] lg:pb-[32px] wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.4s"
+          >
+            We give leaders a data-backed, systematic way to assess
+            opportunities, align stakeholders, and pivot with confidence.
+          </p>
+
+          <div class="space-y-4">
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.5s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img
+                  src="/assets/icons/green-right.svg"
+                  alt="check icon"
+                  class="object-contain w-full h-full"
+                />
+              </span>
+              <span>Evaluate initiatives in minutes, not months.</span>
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.6s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img
+                  src="/assets/icons/green-right.svg"
+                  alt="check icon"
+                  class="object-contain w-full h-full"
+                />
+              </span>
+              <span
+                >Uncover high-ROI opportunities and avoid costly mistakes.</span
+              >
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.7s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img
+                  src="/assets/icons/green-right.svg"
+                  alt="check icon"
+                  class="object-contain w-full h-full"
+                />
+              </span>
+              <span
+                >Secure executive and stakeholder buy-in with transparent
+                scores.</span
+              >
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.8s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img
+                  src="/assets/icons/green-right.svg"
+                  alt="check icon"
+                  class="object-contain w-full h-full"
+                />
+              </span>
+              <span>Build products customers actually adopt.</span>
+            </div>
+          </div>
+
+          <div
+            class="wow animate__animated animate__fadeInUp flex flex-col items-center gap-4 sm:flex-row sm:flex-wrap w-full mt-[25px] sm:mt-[30px] lg:mt-[48px]"
+            data-wow-delay="1s"
+          >
+            <button
+              class="primary-button px-[24px] py-[15px] sm:py-[11px] lg:px-[38px] lg:py-[15px] w-full sm:w-auto uppercase flex items-center justify-center gap-2"
+            >
+              Learn more
+            </button>
+            <button
+              class="secondary-button-2 px-[24px] py-[15px] sm:py-[11px] lg:px-[38px] lg:py-[15px] w-full sm:w-auto uppercase flex items-center justify-center gap-2"
+            >
+              Product tour
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--End Problem + Value Proposition -->
+
+    <!-- How Paybacck Helps -->
+    <section id="PaybacckHelps" class="pt-[60px] lg:pt-[150px]">
+      <div
+        class="flex flex-col items-center gap-[30px] lg:flex-row lg:gap-[78px] container"
+      >
+        <div
+          class="lg:w-[51%] wow animate__animated animate__fadeIn"
+          data-wow-duration="1s"
+          data-wow-offset="120"
+        >
+          <p
+            class="tag w-fit wow animate__animated animate__fadeIn"
+            data-wow-delay="0.1s"
+          >
+            How Paybacck Helps
+          </p>
+
+          <h2
+            class="pt-4 section-header lg:pt-5 wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.2s"
+          >
+            Turn Tech Uncertainty Into Business Growth.
+          </h2>
+
+          <p
+            class="pt-4 pb-6 section-description lg:pt-6 lg:pb-8 wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.3s"
+          >
+            70% of all technology initiatives fail to deliver business value,
+            and 31% are canceled before completion, costing companies ~US $150
+            billion a year.
+          </p>
+
+          <div class="space-y-4">
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.4s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img
+                  src="/assets/icons/green-right.svg"
+                  alt="check icon"
+                  class="object-contain w-full h-full"
+                />
+              </span>
+              <span class="leading-snug"
+                >Save Millions: Prevent wasted spend with early no-go
+                calls.</span
+              >
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.5s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img
+                  src="/assets/icons/green-right.svg"
+                  alt="check icon"
+                  class="object-contain w-full h-full"
+                />
+              </span>
+              <span class="leading-snug"
+                >Accelerate Decisions: Move from idea to validation in
+                days.</span
+              >
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.6s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img
+                  src="/assets/icons/green-right.svg"
+                  alt="check icon"
+                  class="object-contain w-full h-full"
+                />
+              </span>
+              <span class="leading-snug"
+                >Boost Alignment: Common framework builds trust across IT,
+                product, and business teams.</span
+              >
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.7s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img
+                  src="/assets/icons/green-right.svg"
+                  alt="check icon"
+                  class="object-contain w-full h-full"
+                />
+              </span>
+              <span class="leading-snug"
+                >Drive Growth: Identify products and innovations that
+                scale.</span
+              >
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.8s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img
+                  src="/assets/icons/green-right.svg"
+                  alt="check icon"
+                  class="object-contain w-full h-full"
+                />
+              </span>
+              <span class="leading-snug"
+                >Reduce Risk: Built-in risk analysis reduces failed
+                launches.</span
+              >
+            </div>
+          </div>
+
+          <div
+            class="wow animate__animated animate__fadeInUp flex flex-col items-center w-full gap-4 mt-6 sm:flex-row sm:flex-wrap sm:mt-8 lg:mt-12"
+            data-wow-delay="0.9s"
+          >
+            <button
+              class="flex items-center justify-center w-full gap-2 px-6 py-4 uppercase primary-button sm:py-3 lg:px-10 lg:py-4 sm:w-auto"
+            >
+              Learn more
+            </button>
+            <button
+              class="flex items-center justify-center w-full gap-2 px-6 py-4 uppercase secondary-button-2 sm:py-3 lg:px-10 lg:py-4 sm:w-auto"
+            >
+              Product tour
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="lg:w-[49%] relative wow animate__animated animate__fadeIn"
+          data-wow-duration="1s"
+          data-wow-offset="120"
+        >
+          <img
+            src="./assets/images/investment.png"
+            alt="investment"
+            class="absolute bottom-0 left-0 lg:bottom-24 lg:-left-16 wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.5s"
+          />
+          <img
+            src="/assets/images/PaybacckHelps.png"
+            alt="PaybacckHelps.png"
+            class="wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.3s"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!--End How Paybacck Helps -->
+
+    <!-- Features & Platform Pillars -->
+    <section id="PlatformPillars" class="pt-[60px] lg:pt-[120px]">
+      <div
+        class="flex flex-col-reverse items-center gap-[30px] lg:flex-row lg:gap-[78px] container"
+      >
+        <div
+          class="lg:w-[49%] wow animate__animated animate__fadeIn"
+          data-wow-duration="1.2s"
+        >
+          <img
+            src="/assets/images/PlatformPillars.png"
+            alt="Platform Pillars Image"
+          />
+        </div>
+
+        <div
+          class="lg:w-[51%] wow animate__animated animate__fadeIn"
+          data-wow-duration="1.2s"
+        >
+          <p
+            class="tag w-fit wow animate__animated animate__fadeInDown"
+            data-wow-delay="0.1s"
+          >
+            Features & Platform Pillars
+          </p>
+
+          <h2
+            class="section-header pt-[16px] lg:pt-[20px] wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.2s"
+          >
+            Everything You Need to Invest With Precision.
+          </h2>
+
+          <p
+            class="section-description pt-[16px] lg:pt-[24px] pb-[22px] lg:pb-[32px] lg:w-2/3 wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.4s"
+          >
+            A suite of 16 research-led assessment & pivot tools & online
+            scorecards provide the critical answers you seek.
+          </p>
+
+          <div class="space-y-4">
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.5s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img src="/assets/icons/green-right.svg" alt="check icon" />
+              </span>
+              <span
+                >Precision Invest Suite: 16 assessment and pivot tools with
+                online scorecards.</span
+              >
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex gap-3 right-text"
+              data-wow-delay="0.6s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img src="/assets/icons/green-right.svg" alt="check icon" />
+              </span>
+              <span
+                >Opportunity, Execution, Product Scoring: Quickly measure
+                potential, readiness, and fit.</span
+              >
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.7s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img src="/assets/icons/green-right.svg" alt="check icon" />
+              </span>
+              <span
+                >Effort & Cost Estimation: Get realistic budgets and timelines
+                upfront.</span
+              >
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.8s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img src="/assets/icons/green-right.svg" alt="check icon" />
+              </span>
+              <span
+                >Portfolio View: Compare initiatives, prioritize, and allocate
+                resources with confidence.</span
+              >
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.9s"
+            >
+              <span
+                class="inline-flex items-center justify-center flex-shrink-0 w-6 h-6"
+              >
+                <img src="/assets/icons/green-right.svg" alt="check icon" />
+              </span>
+              <span
+                >Training & Consulting: Upskill teams and scale enterprise
+                adoption seamlessly.</span
+              >
+            </div>
+          </div>
+
+          <div
+            class="wow animate__animated animate__fadeInUp flex flex-col items-center gap-4 sm:flex-row sm:flex-wrap w-full mt-[25px] sm:mt-[30px] lg:mt-[48px]"
+            data-wow-delay="1.1s"
+          >
+            <button
+              class="primary-button px-[24px] py-[15px] sm:py-[11px] lg:px-[38px] lg:py-[15px] w-full sm:w-auto uppercase flex items-center justify-center gap-2"
+            >
+              Explore the Tools
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Features & Platform Pillars -->
+
+    <!-- Who It’s For -->
+    <section id="WhoFors" class="pt-[60px] lg:pt-[120px] overflow-hidden">
+      <div
+        class="container flex flex-col items-center gap-[30px] lg:flex-row lg:gap-[78px]"
+      >
+        <div
+          class="w-full lg:w-[51%] wow animate__animated animate__fadeIn"
+          data-wow-duration="1s"
+          data-wow-delay="0.1s"
+        >
+          <p
+            class="tag w-fit wow animate__animated animate__fadeInDown"
+            data-wow-delay="0.2s"
+          >
+            Who It’s For
+          </p>
+
+          <h2
+            class="section-header pt-[16px] lg:pt-[20px] wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.3s"
+          >
+            Designed for Leaders Who Can’t Afford Guesswork.
+          </h2>
+
+          <p
+            class="section-description pt-[16px] lg:pt-[24px] pb-[22px] lg:pb-[32px] lg:w-2/3 wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.4s"
+          >
+            CIOs & CTOs
+          </p>
+
+          <div class="space-y-4 sm:space-y-6">
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.5s"
+            >
+              <img
+                src="/assets/icons/green-right.svg"
+                alt="Green check icon"
+                class="w-6 h-6"
+              />
+              <span>Enterprise & Mid-Market Product Leaders</span>
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.6s"
+            >
+              <img
+                src="/assets/icons/green-right.svg"
+                alt="Green check icon"
+                class="w-6 h-6"
+              />
+              <span>Innovation & Digital Transformation Teams</span>
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.7s"
+            >
+              <img
+                src="/assets/icons/green-right.svg"
+                alt="Green check icon"
+                class="w-6 h-6"
+              />
+              <span>Startups seeking investor confidence</span>
+            </div>
+
+            <div
+              class="wow animate__animated animate__fadeInUp flex items-center gap-3 right-text"
+              data-wow-delay="0.8s"
+            >
+              <img
+                src="/assets/icons/green-right.svg"
+                alt="Green check icon"
+                class="w-6 h-6"
+              />
+              <span>Investors evaluating portfolio opportunities</span>
+            </div>
+          </div>
+
+          <div
+            class="wow animate__animated animate__fadeInUp flex flex-col items-center gap-4 sm:flex-row sm:flex-wrap w-full mt-[25px] sm:mt-[30px] lg:mt-[48px]"
+            data-wow-delay="1s"
+          >
+            <button
+              class="primary-button px-[24px] py-[15px] sm:py-[11px] lg:px-[38px] lg:py-[15px] w-full sm:w-auto uppercase flex items-center justify-center gap-2"
+            >
+              Learn more
+            </button>
+            <button
+              class="secondary-button-2 px-[24px] py-[15px] sm:py-[11px] lg:px-[38px] lg:py-[15px] w-full sm:w-auto uppercase flex items-center justify-center gap-2"
+            >
+              Product tour
+            </button>
+          </div>
+        </div>
+        <div
+          class="lg:w-[49%] wow animate__animated animate__fadeIn"
+          data-wow-duration="1s"
+          data-wow-delay="0.3s"
+        >
+          <img
+            src="/assets/images/WhoIt’For.png"
+            alt="Who It's For Image"
+            loading="lazy"
+            class="w-full h-auto object-contain"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- End Who It’s For -->
+
+    <!-- How It Works -->
+    <section
+      id="work"
+      class="relative overflow-hidden text-white bg-center bg-no-repeat bg-cover mt-[60px] lg:mt-[120px] wow animate__animated animate__fadeIn"
+      style="background-image: url('/assets/images/HowItWorks-bg.png')"
+      data-wow-duration="1s"
+    >
+      <div class="py-[60px] lg:py-[100px] container">
+        <div class="py-[60px] lg:py-[100px]">
+          <div class="text-center">
+            <span
+              class="text-sm rounded-full px-[12px] py-[8px] bg-white/25 border border-white/10 wow animate__animated animate__fadeInDown"
+              data-wow-delay="0.1s"
+            >
+              How It Works
+            </span>
+
+            <h6
+              class="text-[25px] lg:text-[40px] leading-tight pt-[15px] lg:pt-[20px] pb-[30px] lg:pb-[40px] wow animate__animated animate__fadeInUp"
+              data-wow-delay="0.2s"
+            >
+              From Idea to Confidence in 3 Steps
+            </h6>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-[25px] lg:gap-[40px]">
+            <div
+              class="bg-[#2F2E85] p-4 lg:p-6 rounded-3xl wow animate__animated animate__fadeInUp"
+              data-wow-delay="0.3s"
+            >
+              <div
+                class="flex items-center justify-center w-12 h-12 border rounded-full border-[#37B2F7]"
+              >
+                <img src="/assets/icons/lightbulb.svg" alt="lightbulb" />
+              </div>
+              <p
+                class="pt-[20px] lg:pt-[30px] pb-[13px] lg:pb-[15px] text-[20px] font-medium"
+              >
+                Sign up free.
+              </p>
+              <p class="text-sm">No risk, no credit card.</p>
+            </div>
+
+            <div
+              class="bg-[#2F2E85] p-4 lg:p-6 rounded-3xl wow animate__animated animate__fadeInUp"
+              data-wow-delay="0.4s"
+            >
+              <div
+                class="flex items-center justify-center w-12 h-12 border rounded-full border-[#37B2F7]"
+              >
+                <img src="/assets/icons/target.svg" alt="target" />
+              </div>
+              <p
+                class="pt-[20px] lg:pt-[30px] pb-[13px] lg:pb-[15px] text-[20px] font-medium"
+              >
+                Evaluate an initiative.
+              </p>
+              <p class="text-sm">
+                Use Paybacck’s tools on your current or past projects.
+              </p>
+            </div>
+
+            <div
+              class="bg-[#2F2E85] p-4 lg:p-6 rounded-3xl wow animate__animated animate__fadeInUp"
+              data-wow-delay="0.5s"
+            >
+              <div
+                class="flex items-center justify-center w-12 h-12 border rounded-full border-[#37B2F7]"
+              >
+                <img src="/assets/icons/seal-check.svg" alt="seal check" />
+              </div>
+              <p
+                class="pt-[20px] lg:pt-[30px] pb-[13px] lg:pb-[15px] text-[20px] font-medium"
+              >
+                Get your scores & roadmap.
+              </p>
+              <p class="text-sm">
+                See if the initiative is worth it—and know exactly what’s
+                missing.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-wrap items-center justify-center gap-4 mt-[30px] lg:mt-[48px] wow animate__animated animate__fadeInUp"
+            data-wow-delay="0.6s"
+          >
+            <button
+              class="primary-button px-[24px] py-[15px] sm:py-[11px] lg:px-[38px] lg:py-[15px] w-full sm:w-auto uppercase flex items-center justify-center gap-2"
+            >
+              Start My Free Trial
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--End How It Works -->
+
+    <!-- Footer -->
+    <footer
+      class="mt-[60px] lg:mt-[420px] relative bg-[linear-gradient(134.93deg,#00002C_-4.41%,#00308C_104.27%)]"
+    >
+      <div
+        id="contact-us"
+        class="wow animate__animated animate__fadeInUp max-w-[1300px] mx-auto w-full lg:absolute left-0 right-0 lg:-top-[300px] overflow-hidden text-white bg-center bg-no-repeat bg-cover lg:rounded-[59px]"
+        style="background-image: url('/assets/images/CTA.png')"
+      >
+        <div
+          class="flex flex-col md:flex-row gap-[30px] lg:gap-[50px] items-center justify-between h-full pl-[25px] pr-[25px] lg:pr-0 lg:pl-[65px] pt-[20px] lg:pt-[38px]"
+        >
+          <div class="lg:w-[45%]">
+            <h1
+              class="text-[30px] lg:text-[44px] font-semibold text-black leading-tight"
+            >
+              Make Every Tech Investment Count.
+            </h1>
+            <p
+              class="text-[18px] text-black leading-[22px] pt-[12px] lg:pt-[16px] pb-[25px] lg:pb-[35px]"
+            >
+              Start using Paybacck today—risk-free—and see how fast, clear
+              investment decisions can transform your roadmap.
+            </p>
+            <button
+              class="relative z-30 cursor-pointer primary-button px-[24px] py-[15px] sm:py-[11px] lg:px-[38px] lg:py-[15px]"
+            >
+              Start Free • No Credit Card Needed
+            </button>
+          </div>
+          <div class="lg:-mr-4">
+            <img
+              src="/assets/images/Dashboard.png"
+              alt="Dashboard"
+              class="rounded-xl lg:rounded-0"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="relative pt-[60px] lg:pt-[240px] text-white">
+        <div class="container">
+          <div
+            class="flex flex-col justify-between gap-8 lg:flex-row lg:gap-36"
+          >
+            <div class="w-full lg:max-w-[280px]">
+             <a href="#home">
+               <img
+                src="/assets/icons/Paybacck.svg"
+                alt="Payback Logo"
+                class="w-auto h-10 mx-auto lg:mx-0"
+              />
+             </a>
+
+              <p class="font-semibold text-[16px] pt-5 lg:pt-10 pb-2 lg:pb-5">
+                Offices
+              </p>
+              <p class="text-[15px] opacity-70 leading-relaxed">
+                5700 Tennyson Parkway Suite 300, Plano, TX, 75024 USA
+              </p>
+
+              <p class="pt-5 pb-3 font-medium text-[15px]">Drop us a line</p>
+              <a href="#" class="text-primary underline text-[15px] break-all">
+                info@Paybacck.com
+              </a>
+            </div>
+
+            <div class="w-full">
+              <div
+                class="grid grid-cols-2 gap-6 sm:grid-cols-3 md:grid-cols-4 lg:gap-12"
+              >
+                <div>
+                  <p class="font-semibold text-[16px] sm:text-[18px]">
+                    Quick Links
+                  </p>
+                  <ul class="pt-4 sm:pt-6 space-y-2 sm:space-y-3 text-[15px]">
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100">Home</a>
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Features</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Services</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >About Us</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Pricing</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100">FAQ</a>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="font-semibold text-[16px] sm:text-[18px]">
+                    Company
+                  </p>
+                  <ul class="pt-4 sm:pt-6 space-y-2 sm:space-y-3 text-[15px]">
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100">About</a>
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Careers</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100">Press</a>
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100">Blog</a>
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Events</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Partners</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="font-semibold text-[16px] sm:text-[18px]">
+                    Resources
+                  </p>
+                  <ul class="pt-4 sm:pt-6 space-y-2 sm:space-y-3 text-[15px]">
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Support Center</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Knowledge Base</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Video Tutorials</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Case Studies</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >White Papers</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >E-books</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Tutorials</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="font-semibold text-[16px] sm:text-[18px]">
+                    Product
+                  </p>
+                  <ul class="pt-4 sm:pt-6 space-y-2 sm:space-y-3 text-[15px]">
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Dashboard Overview</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Integration Options</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >API Documentation</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Security Features</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Feature Roadmap</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Product Updates</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Mobile Access</a
+                      >
+                    </li>
+                    <li>
+                      <a href="#" class="opacity-70 hover:opacity-100"
+                        >Demo Videos</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="py-[20px] lg:py-[32px] lg:mt-[40px]">
+          <div
+            class="container flex flex-col md:flex-row items-center justify-between r-t pt-[20px] lg:pt-[32px]"
+          >
+            <p class="text-[16px]">© 2025, Paybacck</p>
+            <div class="flex items-center gap-6 mt-4 md:mt-0">
+              <a href="#" class="text-sm"
+                ><img src="/assets/icons/x.svg" alt="x"
+              /></a>
+              <a href="#" class="text-sm"
+                ><img src="/assets/icons/instragram.svg" alt="x"
+              /></a>
+              <a href="#" class="text-sm"
+                ><img src="/assets/icons/fb.svg" alt="x"
+              /></a>
+              <a href="#" class="text-sm"
+                ><img src="/assets/icons/tiktok.svg" alt="x"
+              /></a>
+              <a href="#" class="text-sm"
+                ><img src="/assets/icons/p.svg" alt="x"
+              /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/js/script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script>
+      new WOW().init();
+    </script>
+  </body>
+</html>
